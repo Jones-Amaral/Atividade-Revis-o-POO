@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\bin\Debug\net10.0\ex 4.exe
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\bin\Debug\net10.0\ex 4.deps.json
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\bin\Debug\net10.0\ex 4.runtimeconfig.json
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\bin\Debug\net10.0\ex 4.dll
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\bin\Debug\net10.0\ex 4.pdb
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\obj\Debug\net10.0\ex 4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\obj\Debug\net10.0\ex 4.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\obj\Debug\net10.0\ex 4.AssemblyInfo.cs
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\obj\Debug\net10.0\ex 4.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\obj\Debug\net10.0\ex 4.dll
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\obj\Debug\net10.0\refint\ex 4.dll
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\obj\Debug\net10.0\ex 4.pdb
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\obj\Debug\net10.0\ex 4.genruntimeconfig.cache
+C:\Users\user\Desktop\Faculdade\3 semestre\POO\Atividades Avaliativas\Atividade-Revis-o-POO\ex 4\obj\Debug\net10.0\ref\ex 4.dll
